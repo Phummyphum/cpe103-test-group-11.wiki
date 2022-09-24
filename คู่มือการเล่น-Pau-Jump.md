@@ -46,8 +46,49 @@
 >
 ![แปรงลบกระดาน แบบกระโดด](https://user-images.githubusercontent.com/110968491/192106624-54773689-4be7-4876-9421-11630caa570c.png)
 >
-4.แท่นที่เหยียบแล้วตายหรือ Game Over คือ 
+4.แท่นที่เหยียบแล้วตายหรือ Game Over คือ ไม้ตาย
 >
+![189980602-f615ee75-9049-4e8e-8388-87cacae6ea59](https://user-images.githubusercontent.com/110968491/192106880-64ee6ef6-af01-4160-bec0-b772c931d387.png)
+
+* ด่านที่ 3
+>
+1.แท่นที่เหยียบปกติได้คือ แฟ้มปกติและตู้
+>
+![แฟ้มปกติ](https://user-images.githubusercontent.com/110968491/192106932-f3dbf04b-b566-4546-830c-66293c8ea27e.png)
+![ตู้เลื่อน](https://user-images.githubusercontent.com/110968491/192106934-7654314c-2a98-4733-8df2-ad2de1b4746f.png)
+>
+2.แท่นที่เหยียบแล้วหักคือ จอ
+>
+![จอ](https://user-images.githubusercontent.com/110968491/192107022-1fe53799-31c6-4b57-9f99-928d4cb1aebe.png)
+>
+3.แท่นที่เหยียบแล้วทำให้กระโดดสูงขึ้นหรือแท่นบูสต์คือ เก้าอี้กระโดด
+>
+![เก้าอี้ กระโดด](https://user-images.githubusercontent.com/110968491/192107048-7295c601-8dbd-4576-8d1e-8060996294ca.png)
+>
+4.แท่นที่เหยียบแล้วตายหรือ Game Over คือ หมุดตาย
+>
+![หมุดตาย](https://user-images.githubusercontent.com/110968491/192107125-36bdca41-f542-4c3a-a788-cc71ecc0fa08.png)
+
+* ด่านที่ 4
+>
+1.แท่นที่เหยียบปกติได้คือ รถเมล์และรถไฟฟ้า 
+>
+![รถไฟฟ้าเลื่อน](https://user-images.githubusercontent.com/110968491/192107256-36842ba1-f4c9-4d3d-a193-2beeb552e4e2.png)
+![รถเมล์ปกติ](https://user-images.githubusercontent.com/110968491/192107253-53018ab1-6017-4e5d-a9f8-79ee3defbd7c.png)
+>
+2.แท่นที่เหยียบแล้วหักคือ บัตรเครดิต
+>
+![บัตรเครดิต](https://user-images.githubusercontent.com/110968491/192107318-66de4195-7a88-4865-a927-5274d2afbaf6.png)
+>
+3.แท่นที่เหยียบแล้วทำให้กระโดดสูงขึ้นหรือแท่นบูสต์คือ เป๋าตังมีเงิน
+>
+![เป๋าตังมีเงิน กระโดด](https://user-images.githubusercontent.com/110968491/192107355-41609d9c-8c35-4771-95ee-83579da459cd.png)
+>
+4.แท่นที่เหยียบแล้วตายหรือ Game Over คือ พัสดุบวกภาษี
+>
+![พัสดุบวกภาษี ตาย](https://user-images.githubusercontent.com/110968491/192107414-6c3dc441-6b70-4ce2-a7ca-03b1ba44c090.png)
+
+## ฉากภายในเกม
 
 
 
