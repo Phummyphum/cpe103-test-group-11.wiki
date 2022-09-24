@@ -90,6 +90,11 @@
 
 ## ฉากภายในเกม
 
+* ด่านที่ 1
+>
+![bg1](https://user-images.githubusercontent.com/110968491/192108440-d47687ec-3fae-4c23-8afc-2bde8f9882d1.png)
+>
+ฉากบ้าน
 
 
 
