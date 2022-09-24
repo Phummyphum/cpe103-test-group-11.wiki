@@ -19,7 +19,7 @@
 ![เตียงปกติ](https://user-images.githubusercontent.com/110968491/192106112-b927127d-02d3-4273-8dca-fdae712745f5.png)
 ![โซฟาเลื่อน](https://user-images.githubusercontent.com/110968491/192106114-8a84ae5f-535a-444c-af32-15e3650dba12.png)
 >
-2.แท่นที่เหยียบแล้วคือ กุญแจ
+2.แท่นที่เหยียบแล้วหักคือ กุญแจ
 >
 ![68747470733a2f2f692e696d6775722e636f6d2f634238463039492e706e67](https://user-images.githubusercontent.com/110968491/192106156-fcbe6b48-f81b-49d9-9a46-1a03103f8745.png)
 >
@@ -30,6 +30,25 @@
 4.แท่นที่เหยียบแล้วตายหรือ Game Over คือ หม้อต้มน้ำร้อน
 >
 ![หม้อน้ำตาย4](https://user-images.githubusercontent.com/110968491/192106244-4cdae221-f988-44b8-a8b3-9dcb9d5dbd9c.png)
+
+* ด่านที่ 2
+>
+1.แท่นที่เหยียบปกติได้คือ โต๊ะปกติและชอล์ก
+>
+![โต๊ะปกติ](https://user-images.githubusercontent.com/110968491/192106542-cd5a9507-0ee4-4bbb-9d47-7364c54ce17a.png)
+![ซ้อคเลื่อน](https://user-images.githubusercontent.com/110968491/192106543-8f21c043-018e-40dc-8ad8-ed79b9bcbdc8.png)
+>
+2.แท่นที่เหยียบแล้วหักคือ ปากกา
+>
+![ปากกาแดง](https://user-images.githubusercontent.com/110968491/192106568-1e559304-0a8f-4e64-9a9e-66893a7201b9.png)
+>
+3.แท่นที่เหยียบแล้วทำให้กระโดดสูงขึ้นหรือแท่นบูสต์คือแปรงลบกระดาน
+>
+![แปรงลบกระดาน แบบกระโดด](https://user-images.githubusercontent.com/110968491/192106624-54773689-4be7-4876-9421-11630caa570c.png)
+>
+4.แท่นที่เหยียบแล้วตายหรือ Game Over คือ 
+>
+
 
 
 
