@@ -11,3 +11,25 @@
 * ปุ่ม D บังคับตัวละครไปทางขวา 
 
 ## รูปแบบของPlatformในด่านต่าง ๆ
+
+* ด่านที่ 1
+>
+1.แท่นที่เหยียบปกติได้คือ เตียงและโซฟา
+>
+![เตียงปกติ](https://user-images.githubusercontent.com/110968491/192106112-b927127d-02d3-4273-8dca-fdae712745f5.png)
+![โซฟาเลื่อน](https://user-images.githubusercontent.com/110968491/192106114-8a84ae5f-535a-444c-af32-15e3650dba12.png)
+>
+2.แท่นที่เหยียบแล้วคือ กุญแจ
+>
+![68747470733a2f2f692e696d6775722e636f6d2f634238463039492e706e67](https://user-images.githubusercontent.com/110968491/192106156-fcbe6b48-f81b-49d9-9a46-1a03103f8745.png)
+>
+3.แท่นที่เหยียบแล้วทำให้กระโดดสูงขึ้นหรือแท่นบูสต์คือปลั๊กไฟ
+>
+![ปลั๊กไฟกระโดด](https://user-images.githubusercontent.com/110968491/192106202-cf0934aa-5854-4389-aea4-ff5748f116e4.png)
+>
+4.แท่นที่เหยียบแล้วตายหรือ Game Over คือ หม้อต้มน้ำร้อน
+>
+![หม้อน้ำตาย4](https://user-images.githubusercontent.com/110968491/192106244-4cdae221-f988-44b8-a8b3-9dcb9d5dbd9c.png)
+
+
+
