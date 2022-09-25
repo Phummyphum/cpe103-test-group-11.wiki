@@ -116,9 +116,14 @@
 
 ## ตัวละคร
 
-* 
+* เด็กน้่อยหัวเกรียนนักเรียนไทย
 >
 ![เด็กน้อย ตัวละครหลัก](https://user-images.githubusercontent.com/110968491/192148111-3a82c5a6-7062-4753-923f-a0a339ce890f.png)
+
+* หนุ่มแว่นเนิร์ด
+>
+![หนุ่มแว่น](https://user-images.githubusercontent.com/110968491/192155916-27a377ac-11cd-4e8a-bf15-bc927a9d82f7.png)
+
 
 
 
