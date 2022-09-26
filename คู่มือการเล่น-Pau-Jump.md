@@ -9,6 +9,8 @@
 
 * ปุ่ม A บังคับตัวละครไปทางซ้าย
 * ปุ่ม D บังคับตัวละครไปทางขวา 
+>
+![Screenshot (78)](https://user-images.githubusercontent.com/110968491/192325991-110025be-5c0a-4af0-9465-20ab3ad0a183.png)
 
 ## รูปแบบของPlatformในด่านต่าง ๆ
 
